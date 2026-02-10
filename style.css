@@ -1,0 +1,170 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #111; /* Dark Mode */
+    color: #eee;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    align-items: center;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+/* Hero Section */
+#hero {
+    height: 80vh; /* 80% of screen height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 12px 30px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05); /* Slight grow effect */
+}
+
+/* Projects Section */
+#projects {
+    padding: 80px 50px;
+    background-color: #0a0a0a; /* Slightly darker */
+}
+
+#projects h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    border-left: 4px solid #fff;
+    padding-left: 20px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 30px;
+    border: 1px solid #333;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #fff;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.card p {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.tags span {
+    background: #333;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 0.7rem;
+    margin-right: 5px;
+    border-radius: 4px;
+}
+
+/* Footer */
+footer {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #000;
+    border-top: 1px solid #333;
+}
+
+footer h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.socials {
+    margin: 30px 0;
+}
+
+.socials a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.socials a:hover {
+    border-color: #fff;
+}
+
+.copyright {
+    color: #555;
+    font-size: 0.8rem;
+    margin-top: 50px;
+}
